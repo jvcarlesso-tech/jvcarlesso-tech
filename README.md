@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi, I'm João Victor Moraes 
 
-<!--
-**jvcarlesso-tech/jvcarlesso-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Mechanical Engineering student at IFES with a strong interest in software development, automation, artificial intelligence, and data analysis.
 
-Here are some ideas to get you started:
+I'm currently building practical projects to improve my programming skills and prepare for a career as a Software Developer.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technologies
+
+- Python
+- NumPy
+- Pandas
+- Matplotlib
+- Tkinter
+- Git & GitHub
+- MATLAB / Octave
+- SQL (learning)
+
+## Current Goals
+
+- Build real-world software projects
+- Learn backend development
+- Improve software architecture skills
+- Contribute to open-source projects
+
+## Featured Projects
+
+- Elo Rating System for Civilization VI players (hobby)
+- Handwritten Digit Recognition using Machine Learning
+- Engineering simulations and automation tools
+
+## Contact
+
+- 📧 jvcarlesso@gmail.com
+- 💼 LinkedIn: https://www.linkedin.com/in/joao-victor-moraes-carlesso-b120b0366/
